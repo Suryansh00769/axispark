@@ -55,7 +55,7 @@
         "@axisparkjs/http": "1.6.1",
         "@axisparkjs/logger": "1.6.1",
         "@modelcontextprotocol/node": "^2.1.2",
-        "@modelcontextprotocol/server": "^2.4.0",
+        "@modelcontextprotocol/server": "^2.5.0",
         "class-validator": "^0.15.1"
     }
 }

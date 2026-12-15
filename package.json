@@ -36,18 +36,18 @@
         "packages/*"
     ],
     "devDependencies": {
-        "@changesets/cli": "^3.1.0",
+        "@changesets/cli": "^3.2.0",
         "@eslint/js": "^10.0.1",
-        "@modelcontextprotocol/client": "^2.4.0",
+        "@modelcontextprotocol/client": "^2.5.0",
         "@swc/core": "^1.16.30",
         "@swc/jest": "^0.2.39",
         "@types/jest": "^30.0.0",
-        "@types/node": "^26.6.11",
+        "@types/node": "^26.6.12",
         "eslint": "^10.14.0",
         "globals": "^17.15.0",
         "jest": "^30.5.2",
         "mongodb": "^7.10.0",
-        "mysql2": "^3.26.1",
+        "mysql2": "^3.26.6",
         "pg": "^8.23.1",
         "prettier": "^3.10.2",
         "socket.io-client": "^4.8.4",
@@ -56,8 +56,8 @@
         "ts-node": "^10.9.2",
         "tsconfig-paths": "^4.2.0",
         "tsx": "^4.23.15",
-        "turbo": "^2.11.13",
+        "turbo": "^2.11.14",
         "typescript": "^6.0.3",
-        "typescript-eslint": "^8.74.0"
+        "typescript-eslint": "^8.75.0"
     }
 }
