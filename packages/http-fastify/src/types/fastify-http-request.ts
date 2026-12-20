@@ -88,13 +88,7 @@ export class FastifyHttpRequest implements HttpRequest {
     }
 
     getHeader(name: string): string | string[] | undefined {
-        const value = this.request.headers[name.toLowerCase()];
-
-        if (Array.isArray(value)) {
-            return value;
-        }
-
-        return value;
+        return this.request.headers[name.toLowerCase()];
     }
 
     async parseMultipart(definition: FileUploadDefinition): Promise<void> {
